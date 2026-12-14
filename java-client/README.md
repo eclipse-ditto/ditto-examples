@@ -17,7 +17,7 @@ The following background knowledge is required for this example
 ## Configure
 
 The examples are preconfigured to work with a local Eclipse Ditto running in Docker. Find more information on
- [GitHub](https://github.com/eclipse/ditto/tree/master/deployment/docker).
+ [GitHub](https://github.com/eclipse-ditto/ditto/tree/main/deployment/docker).
 
 You can change the configuration to your liking by editing `src/main/resources/config.properties`.
 The configured usernames and passwords must be added to the nginx.htpasswd of Eclipse Ditto.
