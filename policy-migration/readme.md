@@ -81,7 +81,7 @@ Run the tool to apply the changes to the policies using the following command
 line:
 
 ```
-deno run --allow-read=config.yml,migration.log,failed.json --allow-write=migration.log,failed.json --allow-net https://github.com/eclipse/ditto-examples/raw/master/policy-migration/src/mod.ts
+deno run --allow-read=config.yml,migration.log,failed.json --allow-write=migration.log,failed.json --allow-net https://github.com/eclipse-ditto/ditto-examples/raw/main/policy-migration/src/mod.ts
 ```
 
 The progress of the migration is logged. If a migration fails for a policy, the
